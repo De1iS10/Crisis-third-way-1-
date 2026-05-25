@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кризис: Третий путь</title>  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #090909;
+      color: #e8e8e8;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background: rgba(0,0,0,0.85);
+      backdrop-filter: blur(8px);
+      padding: 15px 30px;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #222;
+    }
+
+    nav h1 {
+      color: darkred;
+      font-size: 24px;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    nav a {
+      color: #ddd;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    nav a:hover {
+      color: crimson;
+    }
+
+    .hero {
+      height: 100vh;
+      background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+        url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?q=80&w=1800&auto=format&fit=crop') center/cover;
+      display: flex;
+      align-items: center;
+      padding: 60px;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .hero h2 {
+      font-size: 72px;
+      margin-bottom: 20px;
+      line-height: 1.05;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #cfcfcf;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: darkred;
+      color: white;
+      padding: 14px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: crimson;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 100px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      font-size: 42px;
+      margin-bottom: 40px;
+      color: white;
+      border-left: 5px solid darkred;
+      padding-left: 15px;
+    }
+
+    .story-box {
+      background: #121212;
+      padding: 30px;
+      border-radius: 18px;
+      border: 1px solid #1d1d1d;
+      font-size: 18px;
+    }
+
+    .chapters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .chapter-card {
+      background: #121212;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #222;
+      transition: 0.25s;
+    }
+
+    .chapter-card:hover {
+      transform: translateY(-5px);
+      border-color: darkred;
+    }
+
+    .chapter-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .chapter-content {
+      padding: 20px;
+    }
+
+    .chapter-content h3 {
+      margin-bottom: 10px;
+      color: white;
+    }
+
+    .characters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .character {
+      background: #121212;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #222;
+    }
+
+    .character img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .character-info {
+      padding: 20px;
+    }
+
+    .character-info h3 {
+      margin-bottom: 10px;
+    }
+
+    .world-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .world-box {
+      background: #121212;
+      padding: 25px;
+      border-radius: 18px;
+      border: 1px solid #222;
+    }
+
+    footer {
+      padding: 40px;
+      text-align: center;
+      color: #777;
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 700px) {
+      .hero {
+        padding: 30px;
+      }
+
+      .hero h2 {
+        font-size: 44px;
+      }
+
+      nav ul {
+        display: none;
+      }
+    }
+  </style></head>
+<body>  <nav>
+    <h1>КРИЗИС</h1><ul>
+  <li><a href="#story">Сюжет</a></li>
+  <li><a href="#chapters">Главы</a></li>
+  <li><a href="#characters">Персонажи</a></li>
+  <li><a href="#world">Мир</a></li>
+</ul>
+
+  </nav>  <header class="hero">
+    <div class="hero-content">
+      <h2>КРИЗИС:<br>ТРЕТИЙ ПУТЬ</h2><p>
+    После распада государства промышленный пояс погрузился
+    в голод, вооружённые конфликты и диктат группировок.
+    Новый порядок уже идёт.
+  </p>
+
+  <a href="#chapters" class="btn">Читать главы</a>
+</div>
+
+  </header>  <section id="story">
+    <h2 class="section-title">Сюжет</h2><div class="story-box">
+  После энергетического кризиса и серии военных переворотов
+  огромная территория бывшего союза превратилась в десятки
+  автономных зон.
+
+  <br><br>
+
+  Заводы стоят. Железные дороги разрушены. Старые армии распались
+  на частные батальоны. Люди выживают под контролем корпораций,
+  наёмников и местных диктаторов.
+
+  <br><br>
+
+  Артём Волков возвращается в Восток-17 — индустриальный город,
+  где когда-то исчез его отец. Там он сталкивается с организацией
+  «Третий путь», обещающей восстановить порядок любой ценой.
+</div>
+
+  </section>  <section id="chapters">
+    <h2 class="section-title">Главы</h2><div class="chapters">
+
+  <div class="chapter-card">
+    <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&w=1600&auto=format&fit=crop" alt="Глава 1">
+
+    <div class="chapter-content">
+      <h3>Глава 1 — Тишина после сирен</h3>
+
+      <p>
+        Артём возвращается в разрушенный Восток-17 и впервые
+        сталкивается с новой властью.
+      </p>
+    </div>
+  </div>
+
+  <div class="chapter-card">
+    <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?q=80&w=1600&auto=format&fit=crop" alt="Глава 2">
+
+    <div class="chapter-content">
+      <h3>Глава 2 — Район без закона</h3>
+
+      <p>
+        Контроль над городом делят вооружённые группировки,
+        бывшие военные и чёрный рынок.
+      </p>
+    </div>
+  </div>
+
+  <div class="chapter-card">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop" alt="Глава 3">
+
+    <div class="chapter-content">
+      <h3>Глава 3 — Третий путь</h3>
+
+      <p>
+        В городе появляется сила, предлагающая стабильность,
+        но цена за неё слишком высока.
+      </p>
+    </div>
+  </div>
+
+</div>
+
+  </section>  <section id="characters">
+    <h2 class="section-title">Персонажи</h2><div class="characters">
+
+  <div class="character">
+    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop" alt="Артём">
+
+    <div class="character-info">
+      <h3>Артём Волков</h3>
+      <p>
+        Бывший курсант. Ищет исчезнувшего отца и постепенно
+        становится лидером сопротивления.
+      </p>
+    </div>
+  </div>
+
+  <div class="character">
+    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1200&auto=format&fit=crop" alt="Романов">
+
+    <div class="character-info">
+      <h3>Генерал Романов</h3>
+      <p>
+        Создатель движения «Третий путь». Убеждён, что свобода
+        разрушила страну.
+      </p>
+    </div>
+  </div>
+
+  <div class="character">
+    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200&auto=format&fit=crop" alt="Мира">
+
+    <div class="character-info">
+      <h3>Мира</h3>
+      <p>
+        Контрабандистка и журналистка. Знает слишком много о том,
+        что произошло до распада.
+      </p>
+    </div>
+  </div>
+
+</div>
+
+  </section>  <section id="world">
+    <h2 class="section-title">Мир</h2><div class="world-grid">
+
+  <div class="world-box">
+    <h3>Восток-17</h3>
+    <p>
+      Огромный промышленный город, построенный вокруг военных заводов.
+      После кризиса превратился в поле войны.
+    </p>
+  </div>
+
+  <div class="world-box">
+    <h3>Третий путь</h3>
+    <p>
+      Военно-политическое движение, обещающее вернуть порядок,
+      уничтожив коррупцию и демократии старого мира.
+    </p>
+  </div>
+
+  <div class="world-box">
+    <h3>Северные дороги</h3>
+    <p>
+      Единственный безопасный торговый маршрут между регионами.
+      Контролируется частными армиями.
+    </p>
+  </div>
+
+</div>
+
+  </section>  <footer>
+    © 2026 Кризис: Третий путь
+  </footer></body>
+</html>
